@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hello, I'm Ioanna Hatzidakis
 
-<!--
-**ihatzidakis/ihatzidakis** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ioannahatzidakis/)
 
-Here are some ideas to get you started:
+Cybersecurity graduate (B.S., 3.9 GPA) with a Criminal Justice background and an investigative approach to security work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Objective
+
+I'm looking to start my career as a SOC Analyst or Security Analyst, building on hands-on experience in log analysis, Windows forensics, and endpoint hardening.
+
+## Tools
+
+![Nmap](https://img.shields.io/badge/-Nmap-4682B4?style=for-the-badge&logoColor=white)
+![Burp Suite](https://img.shields.io/badge/-Burp_Suite-FF6633?style=for-the-badge&logoColor=white)
+![Autopsy](https://img.shields.io/badge/-Autopsy-333333?style=for-the-badge&logoColor=white)
+![PowerShell](https://img.shields.io/badge/-PowerShell-5391FE?style=for-the-badge&logo=powershell&logoColor=white)
+
+## Certifications
+
+![Security+](https://img.shields.io/badge/-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white)
+
+## Projects
+
+- [Cybersecurity Labs](https://github.com/ihatzidakis/cybersecurity-labs)
