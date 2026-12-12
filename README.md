@@ -8,6 +8,12 @@ Cybersecurity graduate (B.S., 3.9 GPA) with a Criminal Justice background and an
 
 I'm looking to start my career as a SOC Analyst or Security Analyst, building on hands-on experience in log analysis, Windows forensics, and endpoint hardening.
 
+## Skills
+
+| Skill | Associated Project |
+| --- | --- |
+| Log analysis and brute-force detection | [CTF Log Analysis](https://github.com/ihatzidakis/cybersecurity-labs/tree/main/ctf-writeups) |
+
 ## Tools
 
 ![Nmap](https://img.shields.io/badge/-Nmap-4682B4?style=for-the-badge&logoColor=white)
