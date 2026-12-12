@@ -18,7 +18,7 @@ I'm looking to start my career as a SOC Analyst or Security Analyst, building on
 
 ## Certifications
 
-![Security+](https://img.shields.io/badge/-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white)
+[![Security+](https://img.shields.io/badge/-Security%2B-FF0000?style=for-the-badge&logo=comptia&logoColor=white)](https://www.credly.com/badges/601249db-68b5-456d-b2ec-866f0988664b/public_url)
 
 ## Projects
 
